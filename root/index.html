@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartHub</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Built-in Qt WebChannel library -->
+  <script src="qrc:///qtwebchannel/qwebchannel.js"></script>
+</head>
+<body>
+  <div class="hub-container">
+    <header class="hub-header">
+      <div class="brand">
+        <h1>SmartHub</h1>
+        <span id="connection-badge" class="badge-offline">Connecting...</span>
+      </div>
+
+      <div id="auth-section" class="auth-box">
+  <input type="text" id="username" placeholder="Username:" />
+  <input type="password" id="password" placeholder="Password:" />
+  <button id="login-btn" onclick="handleLogin()">Log In</button>
+</div>
+
+
+    </header>
+
+    <div id="status-banner" class="status-banner">
+      Welcome to SmartHub. Please log in to access SmartHub settings, and Pluto Studios in-Hub apps.
+    </div>
+
+    <main class="hub-main">
+      <div class="toolbar">
+        <h2>Connected SmartTech</h2>
+        <button class="primary-btn" onclick="findLocalSmartTech()">
+          Scan for SmartTech
+        </button>
+      </div>
+
+      <div id="device-grid" class="device-grid">
+        <p class="empty-state">No devices connected yet.</p>
+      </div>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
+
